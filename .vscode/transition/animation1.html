@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: aqua;
+        animation: loveBox 8s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes loveBox{
+        0%{
+            transform: translateX(0);
+            background-color: blue;
+        }
+        25%{
+            transform: translateY(100px);
+            background-color: blueviolet;
+        }
+        50%{
+            transform: translateY(200px);
+            background-color: chocolate;
+        }
+        75%{
+            transform: translateY(300px);
+            background-color: chartreuse;
+        }
+        100%{
+            transform: translateY(400px);
+            background-color: rgb(248, 2, 51);
+        }
+    }
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1::before{
+        content: "Welcome ";
+    }
+    h1::after{
+        content: " class 🏩";
+    }
+    h2::first-letter{
+        color: blue;
+        font-size: 3rem;
+        font-weight: bold;
+    }
+    h2::first-line{
+        color: rgb(145, 143, 143);
+    }
+    h2::selection{
+        background-color: rgb(10, 167, 167);
+        color: rgb(131, 243, 237);
+    }
+    input::placeholder{
+        font-style: italic;
+        color: blue;
+        padding: 3px;
+    }
+</style>
+<body>
+    <h1>to A7</h1>
+    <h2>Midterm calling</h2>
+    <input type="text" placeholder="Message">
+</body>
+</html>

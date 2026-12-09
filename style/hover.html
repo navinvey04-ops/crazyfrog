@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .box{
+        width: 100px;
+        height: 100px;
+        margin: 100px auto;
+        background-color: crimson;
+    }
+    /* hover */
+    .box:hover{
+        background-color: red;
+    }
+    button{
+        width: 100px;
+        height: 40px;
+        background-color: blue;
+        border: none;
+        border-radius: 10px;
+        margin: auto;
+    }
+    /* active process when we click it */
+    button:active{
+        background-color: darkblue;
+    }
+    input{
+        width: 200px;
+        height: 30px;
+    }
+    /* focus process when we focus */
+    input:focus{
+        background-color: rgb(217, 252, 252);
+    }
+    a:link{
+        color: aqua;
+    }
+    a:visited{
+        color: chartreuse;
+    }
+</style>
+<body>
+    <div class="box"></div>
+    <button>Click here</button>
+    <input type="text">
+
+    <a href="">Me</a>
+</body>
+</html>
